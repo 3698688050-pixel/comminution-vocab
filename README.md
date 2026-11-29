@@ -8,14 +8,17 @@
 
 ## 内容
 
-1000 词，四类轮转交错，相邻两张必属不同类，随手翻都是「矿物 + 机器零件 + 化学式 + 指标」的混合：
+407 词，四类轮转交错，相邻两张必属不同类，随手翻都是「矿物 + 机器零件 + 化学式 + 指标」的混合：
 
 | 分类 | 词数 | 例 |
 |---|---:|---|
-| 物料 | 332 | 石英 quartz、铬铁矿 chromite、石英砂 silica sand |
-| 部件 | 256 | 分级轮 classifier wheel、耐磨颚式破碎机 wear-resistant jaw crusher |
-| 化学品 | 162 | 二氧化硅 silicon dioxide、硫酸钙 calcium sulfate、氢氧化钠 sodium hydroxide |
-| 物性 | 250 | 莫氏硬度 Mohs hardness、粒度 particle size、磨机排料功率 mill discharge power |
+| 物料 material | 101 | 石英 quartz、铬铁矿 chromite、石英砂 silica sand |
+| 部件 component | 78 | 分级轮 classifier wheel、耐磨颚式破碎机 wear-resistant jaw crusher |
+| 化学品 chemical | 161 | 二氧化硅 silicon dioxide、硫酸钙 calcium sulfate、氢氧化钠 sodium hydroxide |
+| 物性 metric | 67 | 莫氏硬度 Mohs hardness、粒度 particle size、磨机排料功率 mill discharge power |
+| **合计** | **407** | 以 `data/terms.json` 实际条数为准 |
+
+词数随 `data/terms.js` 变化：改完跑 `node scripts/generate-terms-json.js`，再重数一遍改这张表。
 
 扩充词条覆盖矿物与工艺物料、破碎/粉磨/分级设备及其变体、常见无机化学品和过程测量指标。词条按类目交错排列，范围胶囊只用于筛选，不设每日学习配额。
 
